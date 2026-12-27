@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="68" viewBox="0 0 272 68">
+  <style>text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <clipPath id="r"><rect x="10" y="10" width="48" height="48" rx="8"/></clipPath>
+  <rect x="0.5" y="0.5" width="271" height="67" rx="8" fill="#000" stroke="#262626"/>
+  <g clip-path="url(#r)"><svg x="10" y="10" width="48" height="48" viewBox="0 0 512 512"><rect width="512" height="512" rx="0" fill="#0e0e0e"/><path fill="#f4f4f4" d="M180 64H284L388 168V316A132 132 0 0 1 256 448A132 132 0 0 1 124 316V300H228V316A28 28 0 0 0 284 316V168H180Z"/><path fill="#ff8c00" d="M284 64L388 168H284Z"/></svg></g>
+  <text x="72" y="31" font-size="15" fill="#d0d0d0">JavaSkript</text>
+  <text x="72" y="49" font-size="12" fill="#6b6b6b">server scripts in .java</text>
+</svg>
